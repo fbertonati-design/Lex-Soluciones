@@ -1,0 +1,342 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap');
+
+/* --- ESTILOS GENERALES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: #f8f9fa;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* --- HEADER --- */
+.header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('img/lexsoluciones.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+.menu {
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.logo-texto {
+    font-size: 28px;
+    color: white;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.menu .navbar ul {
+    display: flex;
+}
+
+.menu .navbar ul li a {
+    font-size: 18px;
+    padding: 10px 20px;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.menu .navbar ul li a:hover {
+    color: #87ceeb;
+}
+
+.header-content {
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- NUEVA SECCIÓN: NUESTRA FIRMA --- */
+.nuestra-firma {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.nuestra-firma h2 {
+    font-size: 2.8rem;
+    color: #343a40;
+    margin-bottom: 15px;
+}
+
+.nuestra-firma .subtitulo {
+    font-size: 1.1rem;
+    color: #6c757d;
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+    line-height: 1.6;
+}
+
+.firma-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    text-align: left;
+}
+
+.firma-item {
+    background-color: #f8f9fa;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+
+.firma-item h3 {
+    font-size: 1.4rem;
+    color: #343a40;
+    margin-bottom: 15px;
+}
+
+.firma-item p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #6c757d;
+}
+
+/* --- SECCIÓN "POR QUÉ ELEGIRNOS" --- */
+.why-us {
+    background-color: #e9ecef;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.why-us-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.why-us-content h2 {
+    font-size: 2.8rem;
+    color: #343a40;
+    margin-bottom: 15px;
+}
+
+.why-us-content>p {
+    font-size: 1.1rem;
+    color: #6c757d;
+    margin-bottom: 50px;
+    line-height: 1.6;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.feature-item {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.feature-item h4 {
+    font-size: 1.4rem;
+    color: #343a40;
+    margin-bottom: 15px;
+}
+
+.feature-item p {
+    font-size: 1rem;
+    color: #6c757d;
+    line-height: 1.5;
+}
+
+/* --- SECCIÓN: ÁREAS DE PRÁCTICA --- */
+.areas-practica {
+    padding: 80px 0;
+    background-color: #ffffff;
+}
+
+.areas-practica-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.areas-practica-content h2 {
+    font-size: 2.8rem;
+    color: #343a40;
+    margin-bottom: 15px;
+}
+
+.areas-practica-content>p {
+    font-size: 1.1rem;
+    color: #6c757d;
+    margin-bottom: 50px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.areas-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.area-item {
+    background-color: #f8f9fa;
+    padding: 40px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #e9ecef;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.area-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.area-item svg {
+    color: #87ceeb;
+    margin-bottom: 20px;
+}
+
+.area-item h3 {
+    font-size: 1.6rem;
+    color: #343a40;
+    margin-bottom: 15px;
+}
+
+.area-item p {
+    font-size: 1rem;
+    color: #6c757d;
+    line-height: 1.6;
+}
+
+/* --- BOTÓN GENERAL --- */
+.boton-1 {
+    display: inline-block;
+    padding: 15px 35px;
+    background-color: #87ceeb;
+    color: #343a40;
+    font-weight: bold;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-top: 25px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.boton-1:hover {
+    background-color: #343a40;
+    color: white;
+}
+
+/* --- FOOTER --- */
+.footer {
+    background-color: #343a40;
+    color: white;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.footer h3 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px 40px;
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    color: white;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.3s ease;
+    text-align: left;
+}
+
+.footer-links a:hover {
+    color: #87ceeb;
+}
+
+.footer-links svg {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.footer-copy {
+    margin-top: 30px;
+    font-size: 0.9rem;
+    color: #adb5bd;
+}
+
+/* --- DISEÑO RESPONSIVO --- */
+@media (max-width: 992px) {
+    .firma-grid,
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .areas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .menu {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu .navbar {
+        display: none;
+    }
+
+    .areas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .footer-links a {
+        text-align: center;
+    }
+}
